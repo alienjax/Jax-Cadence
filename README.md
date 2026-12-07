@@ -18,7 +18,7 @@ A fast, lightweight, and modern macOS utility designed to batch extract album co
 
 ## Download & Installation
 
-1. Go to the [Releases](https://github.com/alienjax/Jax-Embedder/releases) page.
+1. Go to the [[Releases](https://github.com/alienjax/Jax-Embedder/releases]](https://github.com/alienjax/Jax-Cadence/releases) page.
 2. Download the latest **`Jax Cadence.zip`** file.
 3. Unzip the file and drag **Jax Cadence.app** into your **Applications** folder.
 
