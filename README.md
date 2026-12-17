@@ -1,6 +1,6 @@
 # Jax Cadence for macOS
 
-A fast, lightweight, and modern macOS utility designed to batch extract album cover images from the Apple Music database and embed them directly into your audio files for safekeeping. Artwork can also be removed from file to save space. Free version is limited to process 100 tracks at a time.
+A fast, lightweight, and modern macOS utility designed to batch extract album cover images from the Apple Music database and embed them directly into your audio files for safekeeping. This addresses a bug in Music and iTunes, where they either fail to save images or don't embed the images in the files at all. Artwork can also be removed from file to save space. Free version is limited to process 100 tracks at a time.
 
 <img src="https://github.com/alienjax/Jax-Cadence/blob/main/Screenshots/side.png">
 
