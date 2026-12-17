@@ -5,12 +5,12 @@ A fast, lightweight, and modern macOS utility designed to batch extract album co
 <img src="https://github.com/alienjax/Jax-Cadence/blob/main/Screenshots/side.png">
 
 ## Features
-* **Lightning Fast:** Batches AppleScript commands locally to process tracks instantly.
+* **Artwork Scanner:** Artwork tools to scan for numerous image problems, such as fringe lines, albums with mismatched artwork, artwork that don't match Apple Music, artwork that's too large or tool small, non-square, missing art and others. In addition there are scans for file and track issues.
+* **Artwork Search:** Search all fields with RegEx or the fields directly with over 50 fields to choose from. Search over 50 fields no available in Apple Music. Jax Cadence also allows you to edit all editable fields which aren't available in Apple Music.
+* **Tag Editor** Comprehensive Tag Editor with sections for Images, Editable Fields and Computed Fields. All Editable Fields are available for editing, including all images. 
+* **Artwork Studio** Jax Cadence includes an inline Cover Art Studio to edit images at all stages of the app. The Cover Art Studio has options to resize artwork with Lanczos, Bicubic, Bilinear, as well as AI scaling with included Real-ESRGAN or login to any AI of your choice for scaling. The Transform section includes options to crop, rotate, skew and perspective modification, as well as automatic keystone correction and removal of fringe lines. The Enhance section provides an Enhance slider, Reduce Noise and Remove JPEG Artifacts.You can also manually adjust color with the color adjuster available in apps like Preview.
 * **Batch Download Artwork** "Download to File" option will download all selected files' artwork to a folder. Format can be PNG, or JPEG, and quality can be chosen in settings.
-* **Scan Your Entire Library for Missing Art** Choose art from Apple Music library and embed in albums.
 * **Smart Row of Icons** Now alert you for non-square album covers, Low resolution images, Apple Music artwork mismatch, album artist not matching artist, whether track is downloaded and low bitrate music.
-* **Modern & Seamless:** Modern macOS style Translucent, borderless window with smooth state animations.
-* **Smart Placeholders:** Automatically falls back to custom art if a track has no embedded cover.
 
 
 <img src="https://github.com/alienjax/Jax-Cadence/blob/main/Screenshots/table.png">
